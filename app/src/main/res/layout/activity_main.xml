@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#0B0E14">
+
+    <!-- Badge ikon bulat -->
+    <FrameLayout
+        android:layout_width="88dp"
+        android:layout_height="88dp"
+        android:background="@drawable/bg_icon_badge"
+        android:elevation="8dp"
+        android:layout_marginBottom="20dp">
+
+        <ImageView
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_ball_glyph" />
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bola AI"
+        android:textColor="#EAF0FF"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Asisten AI mengambang, ditenagai Groq"
+        android:textColor="#8792A8"
+        android:textSize="12.5sp"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Kartu status -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_status_card"
+        android:padding="18dp"
+        android:layout_marginBottom="18dp">
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Memuat status..."
+            android:textColor="#C4CCDA"
+            android:textSize="13sp"
+            android:lineSpacingExtra="3dp"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/actionBtn"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Berikan Izin"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_main_action_btn"
+        android:stateListAnimator="@null" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Setelah izin diberikan, bola akan mengambang di layar dan bisa dipakai dari aplikasi manapun."
+        android:textColor="#5A6478"
+        android:textSize="10.5sp"
+        android:gravity="center"
+        android:lineSpacingExtra="2dp" />
+
+</LinearLayout>

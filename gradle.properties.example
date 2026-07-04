@@ -1,0 +1,5 @@
+# Isi dengan Groq API key kamu (jangan commit file ini ke Git publik kalau sudah diisi)
+GROQ_API_KEY=gsk_ganti_dengan_api_key_groq_kamu
+
+android.useAndroidX=true
+kotlin.code.style=official

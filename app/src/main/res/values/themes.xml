@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.BolaAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#3EA8FF</item>
+        <item name="colorPrimaryDark">#1C4D8A</item>
+        <item name="colorAccent">#7C5CFF</item>
+        <item name="android:windowBackground">#0B0E14</item>
+    </style>
+
+    <style name="Theme.Transparent" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

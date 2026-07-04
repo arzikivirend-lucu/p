@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:width="60dp" android:height="60dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="30dp"
+                android:centerX="0.35"
+                android:centerY="0.3"
+                android:startColor="#8FD4FF"
+                android:centerColor="#3EA8FF"
+                android:endColor="#1C4D8A" />
+        </shape>
+    </item>
+</layer-list>
